@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-25",
+  "lastUpdated": "2026-11-01",
   "devices": [
     {
       "brand": "Casper",
@@ -3855,12 +3855,6 @@
     },
     {
       "brand": "Oppo",
-      "codename": "OP620BL1",
-      "model": "PYE130",
-      "marketName": "A7 Pro 5G"
-    },
-    {
-      "brand": "Oppo",
       "codename": "OP623EL1",
       "model": "CPH2931",
       "marketName": "A7 Pro 5G"
@@ -5334,6 +5328,12 @@
       "codename": "OP61E5L1",
       "model": "PMG110",
       "marketName": "K15 Pro+"
+    },
+    {
+      "brand": "Oppo",
+      "codename": "OP620BL1",
+      "model": "PYE130",
+      "marketName": "K15s"
     },
     {
       "brand": "Oppo",
@@ -8349,6 +8349,12 @@
     },
     {
       "brand": "POCO",
+      "codename": "brussels",
+      "model": "2609FPC74I",
+      "marketName": "POCO X8 Power"
+    },
+    {
+      "brand": "POCO",
       "codename": "klee",
       "model": "2511FPC34G",
       "marketName": "POCO X8 Pro"
@@ -9371,6 +9377,12 @@
       "brand": "Redmi",
       "codename": "brussels",
       "model": "2609FRA74G",
+      "marketName": "REDMI Note 17 Pro Max 5G"
+    },
+    {
+      "brand": "Redmi",
+      "codename": "brussels",
+      "model": "2609FRA74I",
       "marketName": "REDMI Note 17 Pro Max 5G"
     },
     {
@@ -34839,6 +34851,12 @@
     },
     {
       "brand": "Tecno",
+      "codename": "TECNO-KN3s",
+      "model": "TECNO KN3",
+      "marketName": "TECNO SPARK Go 3"
+    },
+    {
+      "brand": "Tecno",
       "codename": "TECNO-KM8",
       "model": "TECNO KM8",
       "marketName": "TECNO SPARK Go 5G"
@@ -38016,12 +38034,6 @@
       "codename": "V2355",
       "model": "V2355",
       "marketName": "Y58 5G"
-    },
-    {
-      "brand": "Vivo",
-      "codename": "PD2607",
-      "model": "V2607A",
-      "marketName": "Y600"
     },
     {
       "brand": "Vivo",
