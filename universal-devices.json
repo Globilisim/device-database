@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-01",
+  "lastUpdated": "2026-11-08",
   "devices": [
     {
       "brand": "Casper",
@@ -32271,6 +32271,12 @@
     },
     {
       "brand": "Samsung",
+      "codename": "q8q",
+      "model": "SM-W9027",
+      "marketName": "心系天下 三星 W27"
+    },
+    {
+      "brand": "Samsung",
       "codename": "venenoltechn",
       "model": "SM-G9298",
       "marketName": "领世旗舰8"
@@ -33822,6 +33828,12 @@
       "codename": "TECNO-CN6c",
       "model": "TECNO CN6c",
       "marketName": "TECNO CAMON Slim"
+    },
+    {
+      "brand": "Tecno",
+      "codename": "TECNO-CN6",
+      "model": "TECNO CN6",
+      "marketName": "TECNO CAMON Slim 5G"
     },
     {
       "brand": "Tecno",
