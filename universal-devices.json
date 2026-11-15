@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-08",
+  "lastUpdated": "2026-11-15",
   "devices": [
     {
       "brand": "Casper",
@@ -6111,6 +6111,18 @@
     },
     {
       "brand": "Oppo",
+      "codename": "OP6930L1",
+      "model": "OPD2613",
+      "marketName": "Pad Air6"
+    },
+    {
+      "brand": "Oppo",
+      "codename": "OP6930L1",
+      "model": "OPD2614",
+      "marketName": "Pad Air6"
+    },
+    {
+      "brand": "Oppo",
       "codename": "OP6548L1",
       "model": "OPD2515",
       "marketName": "Pad Mini"
@@ -7356,6 +7368,18 @@
       "codename": "OP62F3L1",
       "model": "CPH2859",
       "marketName": "Reno16c 5G"
+    },
+    {
+      "brand": "Oppo",
+      "codename": "OP65AFL1",
+      "model": "PYK110",
+      "marketName": "Reno17"
+    },
+    {
+      "brand": "Oppo",
+      "codename": "OP669FL1",
+      "model": "PND110",
+      "marketName": "Reno17 Pro"
     },
     {
       "brand": "Oppo",
@@ -41601,9 +41625,39 @@
     },
     {
       "brand": "Xiaomi",
+      "codename": "yupei",
+      "model": "25097RP43G",
+      "marketName": "Xiaomi Pad 8"
+    },
+    {
+      "brand": "Xiaomi",
+      "codename": "yupei",
+      "model": "25097RP43I",
+      "marketName": "Xiaomi Pad 8"
+    },
+    {
+      "brand": "Xiaomi",
       "codename": "piano",
       "model": "25091RP04C",
       "marketName": "Xiaomi Pad 8 Pro"
+    },
+    {
+      "brand": "Xiaomi",
+      "codename": "piano",
+      "model": "25091RP04G",
+      "marketName": "Xiaomi Pad 8 Pro"
+    },
+    {
+      "brand": "Xiaomi",
+      "codename": "yupei",
+      "model": "M656BA",
+      "marketName": "Xiaomi Pad 9"
+    },
+    {
+      "brand": "Xiaomi",
+      "codename": "shuntian",
+      "model": "2612CRPFFC",
+      "marketName": "Xiaomi Pad 9 Pro"
     },
     {
       "brand": "Xiaomi",
