@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-15",
+  "lastUpdated": "2026-11-22",
   "devices": [
     {
       "brand": "Casper",
@@ -4949,12 +4949,6 @@
       "brand": "Oppo",
       "codename": "OP6659L1",
       "model": "CPH2911",
-      "marketName": "Find X10"
-    },
-    {
-      "brand": "Oppo",
-      "codename": "OP6659L1",
-      "model": "OPG09",
       "marketName": "Find X10"
     },
     {
@@ -31995,6 +31989,12 @@
     },
     {
       "brand": "Samsung",
+      "codename": "jinju",
+      "model": "SM-O200P",
+      "marketName": "Intelligent Eyewear"
+    },
+    {
+      "brand": "Samsung",
       "codename": "j1minivelte",
       "model": "SM-J106F",
       "marketName": "J1 Mini Prime"
@@ -34614,6 +34614,12 @@
       "codename": "TECNO-KN4",
       "model": "TECNO KN4",
       "marketName": "TECNO SPARK 50/50S"
+    },
+    {
+      "brand": "Tecno",
+      "codename": "TECNO-KO3",
+      "model": "TECNO KO3",
+      "marketName": "TECNO SPARK 50C"
     },
     {
       "brand": "Tecno",
