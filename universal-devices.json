@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-11-29",
   "devices": [
     {
       "brand": "Casper",
@@ -1716,6 +1716,12 @@
       "codename": "Infinix-X656",
       "model": "Infinix X656",
       "marketName": "Infinix NOTE 7 Lite"
+    },
+    {
+      "brand": "Infinix",
+      "codename": "Infinix-X6887C",
+      "model": "Infinix X6887C",
+      "marketName": "Infinix NOTE Edge"
     },
     {
       "brand": "Infinix",
@@ -6090,6 +6096,24 @@
       "codename": "OP6546L1",
       "model": "OPD2511",
       "marketName": "Pad 5 Pro"
+    },
+    {
+      "brand": "Oppo",
+      "codename": "OP692CL1",
+      "model": "OPD2615",
+      "marketName": "Pad 6 F Lite Edition"
+    },
+    {
+      "brand": "Oppo",
+      "codename": "OP692CL1",
+      "model": "OPD2604",
+      "marketName": "Pad 6 F/Pad 6 F Matte Display Edition"
+    },
+    {
+      "brand": "Oppo",
+      "codename": "OP692CL1",
+      "model": "OPD2605",
+      "marketName": "Pad 6 F/Pad 6 F Matte Display Edition"
     },
     {
       "brand": "Oppo",
