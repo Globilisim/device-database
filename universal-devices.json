@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-06",
   "devices": [
     {
       "brand": "Casper",
@@ -1752,6 +1752,24 @@
       "codename": "Infinix-X6525D",
       "model": "Infinix X6525D",
       "marketName": "Infinix SMART 10 HD"
+    },
+    {
+      "brand": "Infinix",
+      "codename": "Infinix-X6840C",
+      "model": "Infinix X6840",
+      "marketName": "Infinix SMART 20"
+    },
+    {
+      "brand": "Infinix",
+      "codename": "Infinix-X6843",
+      "model": "Infinix X6843",
+      "marketName": "Infinix SMART 20e"
+    },
+    {
+      "brand": "Infinix",
+      "codename": "Infinix-X6843B",
+      "model": "Infinix X6843B",
+      "marketName": "Infinix SMART 20e"
     },
     {
       "brand": "Infinix",
@@ -6095,6 +6113,12 @@
       "brand": "Oppo",
       "codename": "OP6546L1",
       "model": "OPD2511",
+      "marketName": "Pad 5 Pro"
+    },
+    {
+      "brand": "Oppo",
+      "codename": "OP6579L1",
+      "model": "OPD2512",
       "marketName": "Pad 5 Pro"
     },
     {
@@ -33939,6 +33963,18 @@
     },
     {
       "brand": "Tecno",
+      "codename": "TECNO-T1103B",
+      "model": "TECNO T1103B",
+      "marketName": "TECNO MEGAPAD 2"
+    },
+    {
+      "brand": "Tecno",
+      "codename": "TECNO-T1201",
+      "model": "TECNO T1201",
+      "marketName": "TECNO MEGAPAD Pro"
+    },
+    {
+      "brand": "Tecno",
       "codename": "TECNO-T1002",
       "model": "TECNO T1002",
       "marketName": "TECNO MEGAPAD SE 2"
@@ -34049,6 +34085,12 @@
       "brand": "Tecno",
       "codename": "TECNO-KO2",
       "model": "TECNO KO2",
+      "marketName": "TECNO POP 20C"
+    },
+    {
+      "brand": "Tecno",
+      "codename": "TECNO-KO2s",
+      "model": "TECNO KO2s",
       "marketName": "TECNO POP 20C"
     },
     {
