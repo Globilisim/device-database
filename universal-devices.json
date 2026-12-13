@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-13",
   "devices": [
     {
       "brand": "Casper",
@@ -4977,6 +4977,12 @@
     },
     {
       "brand": "Oppo",
+      "codename": "OP6659L1",
+      "model": "OPG09",
+      "marketName": "Find X10"
+    },
+    {
+      "brand": "Oppo",
       "codename": "OP65D7L1",
       "model": "PNA110",
       "marketName": "Find X10 E"
@@ -8019,6 +8025,18 @@
     },
     {
       "brand": "POCO",
+      "codename": "leedsa",
+      "model": "2606FPC72L",
+      "marketName": "POCO C95 Pro"
+    },
+    {
+      "brand": "POCO",
+      "codename": "leedsa",
+      "model": "2606FPC72Y",
+      "marketName": "POCO C95 Pro"
+    },
+    {
+      "brand": "POCO",
       "codename": "lmi",
       "model": "POCO F2 Pro",
       "marketName": "POCO F2 Pro"
@@ -9126,6 +9144,18 @@
       "codename": "tornado",
       "model": "2508CRN2BI",
       "marketName": "REDMI 15C 5G"
+    },
+    {
+      "brand": "Redmi",
+      "codename": "leedsa",
+      "model": "2606FRN72L",
+      "marketName": "REDMI 17"
+    },
+    {
+      "brand": "Redmi",
+      "codename": "leedsa",
+      "model": "2606FRN72Y",
+      "marketName": "REDMI 17"
     },
     {
       "brand": "Redmi",
